@@ -5,7 +5,7 @@
 
 Name: sedutil
 Version: 1.20.0
-Release: alt1
+Release: alt1.afalina1
 Summary: DTA sedutil - Self-encrypting drive management software
 License: GPL-3.0-or-later
 Group: System/Kernel and hardware
@@ -67,5 +67,8 @@ sed -i 's/tarball/%version-%release/' linux/GitVersion.sh
 %_man8dir/sedutil-cli.8*
 
 %changelog
+* Sun Dec 20 2026 antioff <nobody@altlinux.org> 1.20.0-alt1.afalina1
+- Rebuild of ALT Sisyphus 1.20.0-alt1 for p11 (AltLinux), see README-AFALINA.md.
+
 * Sat Aug 03 2024 Vitaly Chikunov <vt@altlinux.org> 1.20.0-alt1
 - First import 1.20.0-4-g3ddb986 (2024-02-10).
